@@ -4,7 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio OS - Windows 11 Style</title>
+    <meta name="description" content="Abiodun Itunuoluwa Alabi builds responsive websites and practical web applications for businesses and organizations.">
+    <meta name="author" content="Abiodun Itunuoluwa Alabi">
+    <meta name="theme-color" content="#0078d4">
+    <title>Abiodun Itunuoluwa Alabi | Web Developer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Segoe+UI:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
@@ -157,7 +160,7 @@
             content: '';
             position: absolute;
             inset: 0;
-            background: rgba(0, 0, 0, 0.15);
+            background: rgba(0, 0, 0, 0.22);
         }
 
         .desktop-icons {
@@ -1351,6 +1354,297 @@
                 font-size: 14px;
             }
         }
+    \n 
+        /* ===== CLIENT-READY POLISH ===== */
+        .desktop-brand {
+            position: absolute;
+            left: 50%;
+            bottom: 92px;
+            transform: translateX(-50%);
+            width: min(760px, calc(100vw - 260px));
+            text-align: center;
+            color: #fff;
+            z-index: 2;
+            pointer-events: none;
+            text-shadow: 0 2px 18px rgba(0,0,0,.45);
+        }
+        .desktop-brand .availability {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            margin-bottom: 10px;
+            padding: 5px 10px;
+            border-radius: 999px;
+            background: rgba(0,0,0,.20);
+            border: 1px solid rgba(255,255,255,.15);
+            backdrop-filter: blur(10px);
+            font-size: 10px;
+            letter-spacing: .2px;
+        }
+        .desktop-brand .availability::before {
+            content: "";
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: #22c55e;
+            box-shadow: 0 0 9px rgba(34,197,94,.8);
+        }
+        .desktop-brand h1 {
+            margin: 0;
+            font-size: clamp(24px, 3.2vw, 40px);
+            line-height: 1.08;
+            font-weight: 650;
+            letter-spacing: -.7px;
+        }
+        .desktop-brand p {
+            margin: 8px auto 0;
+            max-width: 620px;
+            color: rgba(255,255,255,.84);
+            font-size: 12px;
+            line-height: 1.5;
+        }
+        .client-note {
+            padding: 12px 14px;
+            margin-bottom: 15px;
+            border-radius: 11px;
+            background: rgba(0,120,212,.07);
+            border: 1px solid rgba(0,120,212,.13);
+            font-size: 12px;
+            line-height: 1.6;
+        }
+        .client-note strong { color: var(--accent); }
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 9px;
+            margin: 15px 0;
+        }
+        .service-card {
+            padding: 12px;
+            border: 1px solid var(--border-light);
+            border-radius: 11px;
+            background: rgba(0,0,0,.025);
+        }
+        body.dark .service-card {
+            border-color: var(--border-dark);
+            background: rgba(255,255,255,.035);
+        }
+        .service-card strong {
+            display: block;
+            margin-bottom: 4px;
+            font-size: 12px;
+        }
+        .service-card span {
+            display: block;
+            font-size: 11px;
+            line-height: 1.5;
+            color: #666;
+        }
+        body.dark .service-card span { color: #b8b8b8; }
+        .contact-callout {
+            padding: 15px;
+            border-radius: 12px;
+            margin-bottom: 15px;
+            background: linear-gradient(135deg, rgba(0,120,212,.12), rgba(0,120,212,.035));
+            border: 1px solid rgba(0,120,212,.15);
+        }
+        .contact-callout strong { display: block; margin-bottom: 5px; }
+        .contact-callout span {
+            display: block;
+            font-size: 12px;
+            line-height: 1.55;
+            color: #666;
+        }
+        body.dark .contact-callout span { color: #bbb; }
+        @media (max-width: 760px) {
+            .desktop-brand {
+                width: calc(100vw - 170px);
+                left: 50%;
+                bottom: 82px;
+            }
+            .desktop-brand h1 { font-size: 24px; }
+            .desktop-brand p { font-size: 11px; }
+            .service-grid { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 480px) {
+            .desktop-brand {
+                width: calc(100vw - 30px);
+                bottom: 72px;
+            }
+            .desktop-brand h1 { font-size: 22px; }
+            .desktop-brand p { display: none; }
+        }
+    
+        /* ===== PROJECTS POLISH v3 ===== */
+        .projects-intro-v3{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 15px;margin-bottom:14px;border:1px solid var(--border-light);border-radius:12px;background:rgba(255,255,255,.45)}
+        body.dark .projects-intro-v3{border-color:var(--border-dark);background:rgba(0,0,0,.18)}
+        .projects-intro-v3 strong{display:block;font-size:13px;margin-bottom:3px}.projects-intro-v3 span{font-size:11px;line-height:1.5;color:#666}.dark .projects-intro-v3 span{color:#aaa}
+        .projects-available{font-size:10px;font-weight:600;white-space:nowrap;padding:6px 9px;border-radius:999px;background:rgba(34,197,94,.1);color:#16803c;border:1px solid rgba(34,197,94,.18)}
+        body.dark .projects-available{color:#7ee2a8}
+        .projects-grid{grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+        .project-card{background:rgba(255,255,255,.68);border-radius:13px;border:1px solid var(--border-light);overflow:hidden;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+        body.dark .project-card{background:rgba(0,0,0,.28);border-color:var(--border-dark)}
+        .project-card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(0,0,0,.12);border-color:rgba(0,120,212,.3)}
+        .project-thumb{height:155px;display:block}
+        .project-info{padding:14px}
+        .project-topline{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:7px}
+        .project-category{font-size:9px;text-transform:uppercase;letter-spacing:.6px;color:var(--accent);font-weight:700}
+        .project-info h4{font-size:15px;line-height:1.3;margin:0;color:var(--text-light)}
+        body.dark .project-info h4{color:var(--text-dark)}
+        .project-info p{font-size:11px;line-height:1.55;margin:0 0 9px;color:#666}
+        body.dark .project-info p{color:#aaa}
+        .project-tech-label{font-size:9px;text-transform:uppercase;letter-spacing:.5px;font-weight:700;color:#888;margin:5px 0 5px}
+        .project-tags{gap:5px}
+        .project-tag{padding:3px 7px;border-radius:5px;font-size:9px}
+        .project-actions{gap:7px;margin-top:12px;padding-top:10px;border-top:1px solid var(--border-light)}
+        body.dark .project-actions{border-color:var(--border-dark)}
+        .project-actions button,.project-actions a.btn-redirect{padding:8px 7px;border-radius:6px;font-size:10px;font-weight:600}
+        @media(max-width:650px){.projects-intro-v3{align-items:flex-start;flex-direction:column}.projects-available{white-space:normal}.projects-grid{grid-template-columns:1fr}}
+
+    
+        /* ===== MOBILE POLISH v4 ===== */
+        @media (max-width: 768px) {
+            #desktop { min-height: 100dvh; }
+            .desktop-icons {
+                top: 12px;
+                left: 10px;
+                right: 10px;
+                width: auto;
+                display: grid;
+                grid-template-columns: repeat(4, minmax(58px, 1fr));
+                gap: 4px;
+                max-height: 42vh;
+                overflow: hidden;
+            }
+            .desktop-icon { width: auto; padding: 6px 2px; }
+            .desktop-icon .icon-img { width: 40px; height: 40px; font-size: 20px; }
+            .desktop-icon .icon-label { font-size: 10px; text-shadow: 0 1px 4px rgba(0,0,0,.7); }
+
+            .desktop-brand {
+                left: 10px;
+                right: 10px;
+                bottom: 62px;
+                width: auto;
+                transform: none;
+                padding: 9px 12px;
+                border-radius: 12px;
+                background: rgba(0,0,0,.18);
+                border: 1px solid rgba(255,255,255,.12);
+                backdrop-filter: blur(10px);
+                -webkit-backdrop-filter: blur(10px);
+            }
+            .desktop-brand .availability { margin-bottom: 4px; font-size: 9px; padding: 3px 7px; }
+            .desktop-brand h1 { font-size: 17px; line-height: 1.2; margin: 0; }
+            .desktop-brand p { display: block; font-size: 9px; margin-top: 3px; }
+
+            #taskbar { height: 48px; padding: 0 6px; }
+            .taskbar-center { gap: 1px; }
+            .taskbar-item { width: 36px; height: 38px; font-size: 18px; }
+            .taskbar-left, .taskbar-right { min-width: 42px; }
+            .taskbar-time { font-size: 10px; }
+            .taskbar-time .tb-date { display: none; }
+
+            .window {
+                width: calc(100vw - 16px) !important;
+                min-width: 0 !important;
+                left: 8px !important;
+                top: 8px !important;
+                height: calc(100dvh - 64px) !important;
+                min-height: 0 !important;
+                border-radius: 12px;
+            }
+            .window-header { height: 42px; padding: 0 9px; flex-shrink: 0; }
+            .window-title { font-size: 11px; }
+            .window-btn { width: 32px; height: 32px; }
+            .window-content { padding: 14px !important; overflow-y: auto; -webkit-overflow-scrolling: touch; }
+
+            .projects-grid { grid-template-columns: 1fr !important; gap: 12px; }
+            .project-card { min-width: 0; }
+            .project-thumb { height: 165px !important; }
+            .projects-intro-v3 { align-items: flex-start; flex-direction: column; gap: 8px; }
+            .project-actions { flex-direction: row; }
+            .project-actions a { min-height: 38px; display: flex; align-items: center; justify-content: center; }
+
+            .about-grid { gap: 18px; }
+            .profile-img { width: 100px; height: 100px; }
+            .service-grid { grid-template-columns: 1fr !important; }
+            .skills-grid { grid-template-columns: 1fr !important; }
+            .contact-links { grid-template-columns: 1fr !important; }
+            .contact-callout { padding: 12px; }
+            .form-group input, .form-group textarea, .form-group select { font-size: 16px; }
+            .form-group textarea { min-height: 120px; }
+
+            #start-menu { max-height: calc(100dvh - 58px); overflow-y: auto; }
+            #notification-center { max-height: calc(100dvh - 48px); overflow-y: auto; }
+            .search-box { width: calc(100vw - 20px); max-width: none; }
+        }
+
+        @media (max-width: 480px) {
+            .desktop-icons { grid-template-columns: repeat(4, 1fr); max-height: 38vh; }
+            .desktop-icon .icon-img { width: 36px; height: 36px; font-size: 18px; }
+            .desktop-icon .icon-label { font-size: 9px; }
+            .desktop-brand { bottom: 58px; }
+            .desktop-brand h1 { font-size: 15px; }
+            .desktop-brand p { font-size: 8px; }
+            .taskbar-item { width: 32px; }
+            .taskbar-center { gap: 0; }
+            .window { height: calc(100dvh - 60px) !important; }
+            .window-content { padding: 11px !important; }
+            .section-title { font-size: 17px; }
+            .project-thumb { height: 145px !important; }
+            .project-actions { gap: 5px; }
+            .project-actions a { font-size: 10px; }
+        }
+
+    
+        /* ===== FINAL PROFESSIONAL AUDIT ===== */
+        .project-actions .btn-primary,
+        .project-actions .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 34px;
+            border-radius: 7px;
+            font-size: 10px;
+            font-weight: 650;
+            cursor: pointer;
+            text-decoration: none;
+            border: 1px solid transparent;
+            transition: .18s ease;
+        }
+        .project-actions .btn-primary { background: var(--accent); color: #fff; }
+        .project-actions .btn-secondary { background: transparent; color: var(--text-light); border-color: var(--border-light); }
+        body.dark .project-actions .btn-secondary { color: var(--text-dark); border-color: var(--border-dark); }
+        .project-actions .btn-primary:hover,
+        .project-actions .btn-secondary:hover { transform: translateY(-1px); opacity: .92; }
+        .project-actions .btn-disabled {
+            cursor: default !important;
+            opacity: .58;
+            transform: none !important;
+        }
+        .project-actions .btn-disabled:hover { opacity: .58; }
+        .project-proof {
+            margin-top: 9px;
+            font-size: 10px;
+            line-height: 1.45;
+            color: #777;
+        }
+        body.dark .project-proof { color: #aaa; }
+        .profile-img { object-fit: cover; }
+        .portfolio-availability {
+            display:inline-flex;
+            align-items:center;
+            gap:6px;
+            padding:5px 8px;
+            border-radius:999px;
+            background:rgba(34,197,94,.08);
+            border:1px solid rgba(34,197,94,.16);
+            color:#16803c;
+            font-size:10px;
+            font-weight:650;
+        }
+        body.dark .portfolio-availability { color:#80e2a8; }
+
     </style>
 </head>
 
@@ -1377,6 +1671,12 @@
 
     <!-- Desktop Workspace -->
     <div id="desktop">
+        <div class="desktop-brand">
+            <div class="availability">Available for freelance & remote projects</div>
+            <h1>Abiodun Itunuoluwa Alabi</h1>
+            <p>Web Developer · Responsive Websites · Web Applications</p>
+        </div>
+
         <div class="desktop-icons">
             <div class="desktop-icon" onclick="openWindow('projects')">
                 <div class="icon-img" style="background: linear-gradient(135deg, #f093fb, #f5576c);">&#128193;</div>
@@ -1556,20 +1856,18 @@
                     <img src="./Abiodun%20(4).jpg" alt="Profile" class="profile-img">
                 </div>
                 <div class="about-info">
-                    <h3>Dev Abiodun Itunuoluwa</h3>
-                    <p><strong>Full Stack Developer & Designer</strong></p>
-                    <p>Passionate about creating beautiful, functional, and user-centered digital experiences. I bring a unique blend of technical frontend programming skills and creative interactive vision to every project.</p>
-                    <p><strong>Career Goals:</strong></p>
-                    <p>My goal is to continue growing as a developer while contributing to meaningful projects that make a positive impact. I aim to master emerging frontend frameworks and architecture.</p>
-                    <p><strong>Location:</strong> Lagos, Nigeria<br>
-                        <strong>Availability:</strong> Open to freelance & full-time roles
-                    </p>
+                    <h3>Abiodun Itunuoluwa Alabi</h3>
+                    <p><strong>Web Developer • Frontend & Full-Stack Projects</strong></p>
+                    <p>I build responsive websites and practical web applications with a strong focus on usability, clean interfaces and reliable functionality. My goal is to turn an idea or business need into a website people can actually use.</p>
+                    <p><strong>What I can help with:</strong></p>
+                    <div class="service-grid">
+                        <div class="service-card"><strong>Business Websites</strong><span>Modern, mobile-friendly websites for businesses and organizations.</span></div>
+                        <div class="service-card"><strong>Web Applications</strong><span>Interactive apps and dashboards built around real user needs.</span></div>
+                        <div class="service-card"><strong>Frontend Development</strong><span>Clean, responsive interfaces from designs or ideas.</span></div>
+                    </div>
+                    <p><strong>Location:</strong> Nigeria<br><span class="portfolio-availability">Available for freelance & remote projects</span></p>
                     <div class="social-links">
-                        <a href="https://github.com/Harbeey001" target="_blank" class="social-btn">GitHub</a>
-                        <a href="#" target="_blank" class="social-btn">LinkedIn</a>
-                        <a href="#" target="_blank" class="social-btn">Twitter</a>
-                        <a href="https://facebook.com" target="_blank" class="social-btn">Facebook</a>
-                        <a href="https://instagram.com" target="_blank" class="social-btn">Instagram</a>
+                        <a href="https://github.com/Harbeey001" target="_blank" rel="noopener noreferrer" class="social-btn">GitHub</a>
                     </div>
                 </div>
             </div>
@@ -1588,10 +1886,13 @@
             </div>
         </div>
         <div class="window-body">
+            <div class="projects-intro-v3">
+                <div><strong>Selected work</strong><span>Explore a few projects I've built with a focus on responsive design, usability and practical functionality.</span></div>
+                <div class="projects-available">Available for freelance work</div>
+            </div>
             <div class="project-filters">
                 <button class="filter-btn active" onclick="filterProjects('all', this)">All</button>
                 <button class="filter-btn" onclick="filterProjects('web', this)">Web Development</button>
-                <button class="filter-btn" onclick="filterProjects('uiux', this)">UI/UX Design</button>
                 <button class="filter-btn" onclick="filterProjects('personal', this)">Personal Projects</button>
             </div>
             <div class="projects-grid" id="projects-grid">
@@ -1617,7 +1918,7 @@
                 <div class="skill-item">
                     <div class="skill-header">
                         <span class="skill-name">HTML5 / CSS3</span>
-                        <span class="skill-percent">95%</span>
+                        <span class="skill-percent">Strong</span>
                     </div>
                     <div class="skill-bar">
                         <div class="skill-fill" data-width="95"></div>
@@ -1626,7 +1927,7 @@
                 <div class="skill-item">
                     <div class="skill-header">
                         <span class="skill-name">JavaScript (ES6+)</span>
-                        <span class="skill-percent">90%</span>
+                        <span class="skill-percent">Strong</span>
                     </div>
                     <div class="skill-bar">
                         <div class="skill-fill" data-width="90"></div>
@@ -1635,7 +1936,7 @@
                 <div class="skill-item">
                     <div class="skill-header">
                         <span class="skill-name">React.js</span>
-                        <span class="skill-percent">85%</span>
+                        <span class="skill-percent">Working</span>
                     </div>
                     <div class="skill-bar">
                         <div class="skill-fill" data-width="85"></div>
@@ -1644,7 +1945,7 @@
                 <div class="skill-item">
                     <div class="skill-header">
                         <span class="skill-name">UI/UX Design (Figma)</span>
-                        <span class="skill-percent">88%</span>
+                        <span class="skill-percent">Working</span>
                     </div>
                     <div class="skill-bar">
                         <div class="skill-fill" data-width="88"></div>
@@ -1666,27 +1967,28 @@
             </div>
         </div>
         <div class="window-body">
-            <div class="section-title">Get In Touch</div>
+            <div class="section-title">Start a Project</div>
+            <div class="contact-callout"><strong>Have something you want built?</strong><span>Tell me what you need, the problem you want solved and your preferred timeline. I'll get back to you by email.</span></div>
             <form class="contact-form" onsubmit="handleContactSubmit(event)">
                 <div class="form-group">
-                    <label>Your Name</label>
-                    <input type="text" placeholder="John Doe" required>
+                    <label for="contact-name">Your Name</label>
+                    <input id="contact-name" type="text" placeholder="John Doe" required>
                 </div>
                 <div class="form-group">
-                    <label>Email Address</label>
-                    <input type="email" placeholder="john@example.com" required>
+                    <label for="contact-email">Email Address</label>
+                    <input id="contact-email" type="email" placeholder="you@example.com" required>
                 </div>
                 <div class="form-group">
-                    <label>Message</label>
-                    <textarea placeholder="Tell me about your project..." required></textarea>
+                    <label for="contact-message">Project Details</label>
+                    <textarea id="contact-message" placeholder="What would you like me to build?" required></textarea>
                 </div>
                 <button type="submit" class="submit-btn">Send Message</button>
             </form>
             <div class="contact-links">
                 <a href="mailto:alabiitunu03@gmail.com" class="contact-link"><span>&#9993;</span> alabiitunu03@gmail.com</a>
                 <a href="tel:+2348147998118" class="contact-link"><span>&#128222;</span> (+234) 814-799-8118</a>
-                <a href="https://wa.me/2348147998118" target="_blank" class="contact-link"><span>&#128241;</span> WhatsApp</a>
-                <a href="#" target="_blank" class="contact-link"><span>&#128188;</span> Upwork</a>
+                <a href="https://wa.me/2348147998118" target="_blank" rel="noopener noreferrer" class="contact-link"><span>&#128241;</span> WhatsApp</a>
+                <a href="https://github.com/Harbeey001" target="_blank" rel="noopener noreferrer" class="contact-link"><span>&#128187;</span> GitHub</a>
             </div>
         </div>
         <div class="resize-handle" onmousedown="startResize(event, 'win-contact')"></div>
@@ -1708,7 +2010,7 @@
                 <div class="rp-icon">&#128196;</div>
                 <p>Professional Resume PDF</p>
                 <p style="font-size:12px;color:#999;">Last updated: Recent</p>
-                <a href="#" class="download-resume" onclick="showToast('Resume download started!', 'success')">&#128229; Download Resume (PDF)</a>
+                <a href="mailto:alabiitunu03@gmail.com?subject=Resume%20Request" class="download-resume">&#128231; Request Resume (PDF)</a>
             </div>
         </div>
         <div class="resize-handle" onmousedown="startResize(event, 'win-resume')"></div>
@@ -1777,8 +2079,8 @@
             <div class="settings-section">
                 <h4>About</h4>
                 <div class="setting-item">
-                    <span class="setting-label">Portfolio OS v2.0</span>
-                    <span style="font-size:12px;color:#999;">Build 2026.07</span>
+                    <span class="setting-label">Portfolio OS v2.3</span>
+                    <span style="font-size:12px;color:#999;">Client-ready build</span>
                 </div>
             </div>
         </div>
@@ -1815,7 +2117,7 @@
                 id: 1, 
                 title: "Cowrywise Project", 
                 category: "web",
-                desc: "A fully responsive cloned interactive user dashboard application tracking investments and savings pipelines securely.",
+                desc: "A responsive interactive investment and savings dashboard inspired by a modern fintech experience.",
                 tech: ["HTML", "CSS", "JavaScript", "Responsive"],
                 status: "completed",
                 image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=300&fit=crop",
@@ -1826,23 +2128,23 @@
                 id: 2, 
                 title: "THE ALABI'S FARM NIGERIA LIMITED", 
                 category: "web",
-                desc: "An e-commerce agricultural production platform allowing users to seamlessly buy and order farm poultry products directly, including eggs, hens, and broilers.",
+                desc: "An agricultural e-commerce concept designed to help customers browse poultry products and place orders online.",
                 tech: ["HTML5", "CSS3", "Vanilla JS"],
                 status: "completed",
                 image: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=400&h=300&fit=crop",
-                demo: "#", 
-                github: "#"
+                demo: null, 
+                github: null
             },
             {
                 id: 3, 
                 title: "Digital Author Book Showcase", 
                 category: "personal",
-                desc: "A elegant and interactive digital platform cleanly crafted to showcase and manage authored book titles and written assets.",
+                desc: "An interactive digital showcase for presenting authored books and written content in a clean, focused interface.",
                 tech: ["React.js", "CSS Modules", "State Hooks"],
                 status: "progress",
                 image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=300&fit=crop",
-                demo: "#", 
-                github: "#"
+                demo: null, 
+                github: null
             }
         ];
 
@@ -1858,7 +2160,7 @@
                 setTimeout(() => {
                     document.getElementById('loading-screen').style.display = 'none';
                 }, 800);
-            }, 2000);
+            }, 1200);
 
             updateTime();
             setInterval(updateTime, 1000);
@@ -2053,28 +2355,29 @@
                 <div class="project-card" data-category="${p.category}">
                     <img src="${p.image}" alt="${p.title}" class="project-thumb" onerror="this.style.background='linear-gradient(135deg,#667eea,#764ba2)'">
                     <div class="project-info">
-                        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;">
-                            <h4>${p.title}</h4>
-                            <span class="project-status ${p.status === 'completed' ? 'status-completed' : 'status-progress'}">
-                                ${p.status === 'completed' ? 'Completed' : 'In Progress'}
-                            </span>
+                        <div class="project-topline">
+                            <span class="project-category">${p.category === 'uiux' ? 'UI / UX' : p.category === 'personal' ? 'Personal Project' : 'Web Development'}</span>
+                            <span class="project-status ${p.status === 'completed' ? 'status-completed' : 'status-progress'}">${p.status === 'completed' ? 'Completed' : 'In Progress'}</span>
                         </div>
+                        <h4>${p.title}</h4>
                         <p>${p.desc}</p>
+                        <div class="project-tech-label">Built with</div>
                         <div class="project-tags">
                             ${p.tech.map(t => `<span class="project-tag">${t}</span>`).join('')}
                         </div>
                         <div class="project-actions">
-                            ${p.demo !== '#' ? `
-                                <a href="${p.demo}" target="_blank" class="btn-redirect btn-primary">Live Demo</a>
+                            ${p.demo ? `
+                                <a href="${p.demo}" target="_blank" rel="noopener noreferrer" class="btn-redirect btn-primary">Live Demo</a>
                             ` : `
-                                <button class="btn-primary" onclick="event.stopPropagation(); showToast('Live demo coming soon!', 'info')">Live Demo</button>
+                                <button class="btn-primary btn-disabled" disabled>Demo Coming Soon</button>
                             `}
-                            ${p.github !== '#' ? `
-                                <a href="${p.github}" target="_blank" class="btn-redirect btn-secondary">GitHub</a>
+                            ${p.github ? `
+                                <a href="${p.github}" target="_blank" rel="noopener noreferrer" class="btn-redirect btn-secondary">View Code</a>
                             ` : `
-                                <button class="btn-secondary" onclick="event.stopPropagation(); showToast('GitHub Repository coming soon!', 'info')">GitHub</button>
+                                <button class="btn-secondary btn-disabled" disabled>Code Coming Soon</button>
                             `}
                         </div>
+                        <div class="project-proof">${p.status === 'completed' ? 'Completed project · Available to review' : 'Project in progress · More details coming soon'}</div>
                     </div>
                 </div>
             `).join('');
@@ -2096,8 +2399,13 @@
 
         function handleContactSubmit(e) {
             e.preventDefault();
-            showToast('Message transmitted successfully!', 'success');
-            e.target.reset();
+            const name = document.getElementById('contact-name').value.trim();
+            const email = document.getElementById('contact-email').value.trim();
+            const message = document.getElementById('contact-message').value.trim();
+            const subject = encodeURIComponent(`Website Project Inquiry from ${name}`);
+            const body = encodeURIComponent(`Hello Abiodun,\n\n${message}\n\nMy email: ${email}`);
+            window.location.href = `mailto:alabiitunu03@gmail.com?subject=${subject}&body=${body}`;
+            showToast('Opening your email app...', 'success');
         }
 
         function handleFileSelect(e) {
